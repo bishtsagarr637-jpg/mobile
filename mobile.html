@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-size: 20px;
+            padding: 20px;
+        }
+
+        .container {
+            width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+
+        .column {
+            flex: 1;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 12px;
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #ddd;
+            border-radius: 4px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+        }
+
+        @media (max-width: 768px) {
+
+            .container,
+            .row {
+                display: block;
+                width: 100%;
+                padding: 0;
+            }
+
+            .column {
+                width: 100%;
+                margin-bottom: 16px;
+                padding: 8px;
+            }
+
+            body {
+                font-size: 16px;
+                padding: 6px;
+            }
+
+            nav ul {
+                display: block;
+                width: 100%;
+                padding: 0;
+            }
+
+            nav li {
+                display: block;
+                width: 100%;
+                margin-bottom: 8px;
+                text-align: left;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            html,
+            body {
+                overflow-x: hidden;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="column">
+            <h2>Column One</h2>
+            <img src="inosuke-hashibira-1080x1920-22580.png" alt="Example Image">
+            <p>Inosuke Hashibira (嘴平 伊之助, Hashibira Inosuke) is one of the two tritagonists (alongside Zenitsu Agatsuma)
+                of the Demon Slayer: Kimetsu no Yaiba franchise. He is a member of the Demon Slayer Corps who makes use
+                of his self-made sword style Beast Breathing.</p>
+        </div>
+        <div class="column">
+            <h2>Column Two</h2>
+            <img height="1080px" width="1920px" src="tanjiro-kamado-6400x4444-9320.jpg" alt="">
+            <p>Tanjiro Kamado is a fictional character and the main protagonist of Koyoharu Gotouge's manga series Demon
+                Slayer: Kimetsu no Yaiba.</p>
+        </div>
+    </div>
+</body>
+
+</html>
